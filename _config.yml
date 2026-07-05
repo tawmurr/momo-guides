@@ -1,0 +1,5 @@
+# Optional — only used if you enable GitHub Pages (Settings → Pages → Source: main).
+# Renders the guides as a clean little site; delete this file if you don't use Pages.
+title: Access Guides
+description: Setup guides for invited users
+theme: jekyll-theme-cayman

@@ -1,2 +1,14 @@
-# momo-guides
-A collection of guides for users and the newly invited to the Momo Media Server
+# Access Guides
+
+Simple setup guides for friends & family who've been invited to use the server (Plex and more).
+Pick your guide below and follow the steps — each takes just a few minutes.
+
+## Guides
+
+- **[Accessing Plex via Tailscale](plex-access-via-tailscale.md)** — watch the shared Plex library on your phone, computer, or streaming device.
+
+*More guides will be added as services are shared.*
+
+---
+
+*Questions or stuck on a step? Message the person who invited you.*
